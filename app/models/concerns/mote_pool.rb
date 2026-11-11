@@ -21,9 +21,7 @@ module MotePool
     private
 
     def cant_have_more_current_motes_than_total
-      if motes_personal_current > motes_personal_total
-        errors.add(:motes_personal_current, 'cannot be more than total')
-      end
+      errors.add(:motes_personal_current, 'cannot be more than total') if motes_personal_current > motes_personal_total
       if motes_peripheral_current > motes_peripheral_total # rubocop:disable Style/GuardClause
         errors.add(:motes_peripheral_current, 'cannot be more than total')
       end

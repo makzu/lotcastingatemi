@@ -2,7 +2,7 @@
 
 module Api
   module V1
-    # rubocop:disable Metrics/ClassLength
+    # rubocop:disable-next Metrics/ClassLength
     class ChroniclesController < Api::V1::BaseController
       before_action :authenticate_player
       skip_before_action :setup_resource, only: %i[join]
@@ -190,6 +190,5 @@ module Api
         )
       end
     end
-    # rubocop:enable Metrics/ClassLength
   end
 end

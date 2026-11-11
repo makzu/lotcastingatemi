@@ -15,7 +15,8 @@ RSpec.describe 'QcAttacks' do
           patch "/api/v1/qcs/#{attack.qc_attackable_id}/qc_attacks/#{attack.id}",
                 params:,
                 headers: authenticated_header(attack.player)
-        end.to have_enqueued_job(UpdateBroadcastJob).at_least(2).times # create chronicle, character, attack | update chronicle, character, attack
+        end.to have_enqueued_job(UpdateBroadcastJob).at_least(2).times
+        # create chronicle, character, attack | update chronicle, character, attack
 
         expect(response).to have_http_status :ok
         expect(QcAttack.find(attack.id).tags).to eq %w[lethal melee balanced]

@@ -10,6 +10,7 @@ import AlchemicalExcellency, {
 } from './alchemical.ts'
 import CustomExcellency from './custom.ts'
 import DbExcellency, { dbExcellencyAbils } from './dragonblooded.ts'
+import LiminalExcellency from './liminal.ts'
 import LunarExcellency, { lunarExcellencyAbils } from './lunar.ts'
 import SiderealExcellency, { siderealExcellencyAbils } from './sidereal.ts'
 import SolarExcellency, { solarExcellencyAbils } from './solar.ts'
@@ -92,6 +93,8 @@ export function maxExcellency(
       return SiderealExcellency(character, attribute, ability)
     case 'AlchemicalCharacter':
       return AlchemicalExcellency(character, attribute, ability, staticRating)
+    case 'LiminalCharacter':
+      return LiminalExcellency(character, attribute, ability, staticRating)
   }
 
   return CustomExcellency(character, attribute, ability, staticRating, stunt)

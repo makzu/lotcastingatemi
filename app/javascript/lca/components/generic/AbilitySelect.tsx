@@ -14,7 +14,7 @@ import { ABILITIES_ALL, ATTRIBUTES } from '@lca/utils/constants.ts'
 const styles = (theme: Theme) =>
   createStyles({
     root: {
-      width: '8em',
+      minWidth: '8em',
       marginRight: theme.spacing(),
       textTransform: 'capitalize',
     },
@@ -38,6 +38,7 @@ interface Props extends WithStyles<typeof styles> {
   fullWidth?: boolean
   margin?: 'none' | 'dense' | 'normal'
   onChange: NonNullable<TextFieldProps['onChange']>
+  SelectProps?: TextFieldProps['SelectProps']
 }
 class AbilitySelect extends Component<Props> {
   checkChange: typeof this.props.onChange = (e) => {
@@ -86,7 +87,7 @@ class AbilitySelect extends Component<Props> {
         onChange={checkChange}
         margin={props.margin || 'none'}
         fullWidth={props.fullWidth}
-        SelectProps={{ multiple: multiple }}
+        SelectProps={{ multiple: multiple, ...(props.SelectProps ?? {}) }}
       >
         {includeUniversal && (
           <MenuItem value="universal">

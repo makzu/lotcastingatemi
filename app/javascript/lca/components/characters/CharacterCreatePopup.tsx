@@ -14,6 +14,7 @@ import AlchemicalCasteSelect from '@lca/components/characterEditor/exaltTraits/A
 import DbAspectSelect from '@lca/components/characterEditor/exaltTraits/DbAspectSelect.tsx'
 import ExaltTypeSelect from '@lca/components/characterEditor/exaltTraits/ExaltTypeSelect.tsx'
 import InfernalCasteSelect from '@lca/components/characterEditor/exaltTraits/InfernalCasteSelect.tsx'
+import LiminalCasteSelect from '@lca/components/characterEditor/exaltTraits/LiminalCasteSelect.tsx'
 import LunarCasteSelect from '@lca/components/characterEditor/exaltTraits/LunarCasteSelect.tsx'
 import SiderealCasteSelect from '@lca/components/characterEditor/exaltTraits/SiderealCasteSelect.tsx'
 import SolarCasteSelect from '@lca/components/characterEditor/exaltTraits/SolarCasteSelect.tsx'
@@ -43,6 +44,7 @@ const CharacterCreatePopup = () => {
         setExaltType('')
         break
       case 'DragonbloodCharacter':
+      case 'LiminalCharacter':
         setAspect(true)
         setExaltType('')
         break
@@ -191,6 +193,21 @@ const CharacterCreatePopup = () => {
                 instead.
               </Typography>
               <InfernalCasteSelect
+                value={caste}
+                onChange={(e) => setCaste(e.target.value)}
+                fullWidth
+              />
+            </>
+          )}
+          {type === 'LiminalCharacter' && (
+            <>
+              <Typography paragraph>
+                Selecting this option means the system will try to follow the
+                rules in the core book as closely as it can. If your group uses
+                house rules, especially ones that change available Caste
+                Attributes, choose Houserule Attribute-based exalt instead.
+              </Typography>
+              <LiminalCasteSelect
                 value={caste}
                 onChange={(e) => setCaste(e.target.value)}
                 fullWidth

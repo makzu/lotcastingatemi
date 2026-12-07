@@ -20,6 +20,8 @@ export function prettyExaltType(character: Character) {
       return 'Alchemical '
     case 'InfernalCharacter':
       return 'Infernal '
+    case 'LiminalCharacter':
+      return 'Liminal '
     default:
       return titleCase(character.exalt_type)
   }
@@ -43,6 +45,8 @@ export const prettyCanonType = (type: string) => {
       return 'Alchemical Exalt'
     case 'InfernalCharacter':
       return 'Infernal Exalt'
+    case 'LiminalCharacter':
+      return 'Liminal Exalt'
 
     case 'CustomAbilityCharacter':
       return 'Ability-Based Exalt'
@@ -91,6 +95,7 @@ export function exaltTypeBase(character: Character) {
       return 'ability'
     case 'LunarCharacter':
     case 'AlchemicalCharacter':
+    case 'LiminalCharacter':
     case 'CustomAttributeCharacter':
       return 'attribute'
     case 'CustomEssenceCharacter':

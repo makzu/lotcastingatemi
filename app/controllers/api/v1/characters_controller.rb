@@ -77,7 +77,6 @@ module Api
         render json: { error: e.message }, status: :bad_request
       end
 
-      # rubocop:disable Metrics/MethodLength
       def character_params
         params.expect(
           character: [*base_attributes,
@@ -106,7 +105,6 @@ module Api
                       }]
         )
       end
-      # rubocop:enable Metrics/MethodLength
     end
   end
 end

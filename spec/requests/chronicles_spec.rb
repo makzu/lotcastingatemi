@@ -11,7 +11,7 @@ RSpec.describe 'Chronciles' do
 
   context 'when logged in as ST' do
     describe 'renaming a chronicle' do
-      it 'works' do
+      it 'saves the name properly' do
         patch "/api/v1/chronicles/#{chronicle.id}",
               headers: authenticated_header(chronicle.st),
               params:  { chronicle: { name: 'Mystic Quest' }}
@@ -76,7 +76,7 @@ RSpec.describe 'Chronciles' do
       describe "adding a #{char} to a chronicle" do
         let(:character) { create(char, player: not_the_st) }
 
-        it 'works' do
+        it "correctly adds the #{char}" do
           post "/api/v1/chronicles/#{chronicle.id}/add_#{char}/#{character.id}",
                headers: authenticated_header(not_the_st)
 
@@ -89,7 +89,7 @@ RSpec.describe 'Chronciles' do
       describe "remove a #{char} from a chronicle" do
         let(:character) { create(char, player: not_the_st) }
 
-        it 'works' do
+        it "correctly removes the #{char}" do
           post "/api/v1/chronicles/#{chronicle.id}/remove_#{char}/#{character.id}",
                headers: authenticated_header(not_the_st),
                params:  { char.to_s => { chronicle_id: nil }}
@@ -116,7 +116,7 @@ RSpec.describe 'Chronciles' do
     let(:player) { create(:player) }
 
     describe 'joining a chronicle open to new players' do
-      it 'works' do
+      it 'adds the current player to the chronicle' do
         post '/api/v1/chronicles/join',
              headers: authenticated_header(player),
              params:  { invite_code: chronicle.invite_code }

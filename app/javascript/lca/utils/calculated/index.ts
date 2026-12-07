@@ -205,6 +205,7 @@ export const nativeCharmType = (character: Character) => {
 
     case 'LunarCharacter':
     case 'AlchemicalCharacter':
+    case 'LiminalCharacter':
     case 'CustomAttributeCharacter':
       return 'Charms::AttributeCharm'
 

@@ -27,7 +27,9 @@ class Weapon < ApplicationRecord
   def set_traits_for_bolt_attacks
     return unless will_save_change_to_attribute? :tags
 
-    return unless (tags.include?('elemental bolt') && tags_was.exclude?('elemental bolt')) || (tags.include?('crypt bolt') && tags_was.exclude?('crypt bolt'))
+    unless (tags.include?('elemental bolt') && tags_was.exclude?('elemental bolt')) || (tags.include?('crypt bolt') && tags_was.exclude?('crypt bolt'))
+      return
+    end
 
     overrides['damage_attribute'] = { 'use' => 'essence' }
     self.is_artifact = true

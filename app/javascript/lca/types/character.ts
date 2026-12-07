@@ -65,6 +65,7 @@ export type ExaltType =
   | 'AbyssalCharacter'
   | 'AlchemicalCharacter'
   | 'InfernalCharacter'
+  | 'LiminalCharacter'
   | 'CustomAbilityCharacter'
   | 'CustomAttributeCharacter'
   | 'CustomEssenceCharacter'

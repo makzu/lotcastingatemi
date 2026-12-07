@@ -31,6 +31,7 @@ import SpecialtyEditor from './editors/SpecialtyEditor.tsx'
 import WillpowerEditor from './editors/WillpowerEditor.tsx'
 import AlchemicalExaltEditor from './exaltTraits/AlchemicalExaltEditor.tsx'
 import InfernalExaltEditor from './exaltTraits/InfernalExaltEditor.tsx'
+import LiminalExaltEditor from './exaltTraits/LiminalExaltEditor.tsx'
 import LunarExaltEditor from './exaltTraits/LunarExaltEditor.tsx'
 import WeaponEditor from './weapons/index.tsx'
 
@@ -145,6 +146,14 @@ class CharacterEditor extends Component<Props> {
           {character.type === 'InfernalCharacter' && (
             <Grid item xs={12} md={6}>
               <InfernalExaltEditor
+                character={character}
+                onChange={handleChange}
+              />
+            </Grid>
+          )}
+          {character.type === 'LiminalCharacter' && (
+            <Grid item xs={12} md={6}>
+              <LiminalExaltEditor
                 character={character}
                 onChange={handleChange}
               />

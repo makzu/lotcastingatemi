@@ -2,7 +2,7 @@
 
 # app/serializers/qc_serializer.rb
 class QcSerializer < PlayerAssetSerializer
-  # rubocop:disable Layout/EmptyLinesAroundArguments
+  # rubocop:disable-next Layout/EmptyLinesAroundArguments
   attributes :name, :essence, :description, :portrait_link,
              :willpower_temporary, :willpower_permanent,
              :health_level_0s, :health_level_1s, :health_level_2s,
@@ -26,7 +26,6 @@ class QcSerializer < PlayerAssetSerializer
              :ties, :principles,
              :categories,
              :notes
-  # rubocop:enable Layout/EmptyLinesAroundArguments
 
   has_many :qc_attacks
   has_many :qc_charms

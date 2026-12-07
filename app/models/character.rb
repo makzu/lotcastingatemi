@@ -129,7 +129,8 @@ class Character < ApplicationRecord
 
   def self.character_types
     %w[
-      Character SolarCharacter DragonbloodCharacter LunarCharacter SiderealCharacter AbyssalCharacter AlchemicalCharacter InfernalCharacter
+      Character SolarCharacter DragonbloodCharacter LunarCharacter SiderealCharacter AbyssalCharacter
+      AlchemicalCharacter InfernalCharacter LiminalCharacter
       CustomAbilityCharacter CustomAttributeCharacter CustomEssenceCharacter
     ]
   end

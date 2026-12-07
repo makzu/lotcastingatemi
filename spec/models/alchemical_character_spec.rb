@@ -23,7 +23,7 @@ RSpec.describe AlchemicalCharacter do
   end
 
   describe 'caste and favored attributes' do
-    it 'changes caste and favored attributes appropriately on aspect change' do
+    it 'changes caste and favored attributes appropriately on caste change' do
       character.update(caste: 'moonsilver', favored_attributes: %w[ intelligence ])
       expect(character.caste_attributes).to eq %w[ appearance dexterity wits ]
 

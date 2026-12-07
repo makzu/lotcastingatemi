@@ -4,18 +4,18 @@ import TextField from '@material-ui/core/TextField'
 
 import { prettyCanonType } from '@lca/utils/calculated/pretty.ts'
 
+  const MenuItemMapping = (t: string) => (
+    <MenuItem key={t} value={t}>
+      {prettyCanonType(t)}
+    </MenuItem>
+  )
+
 interface Props {
   value: string
   onChange: React.ChangeEventHandler<HTMLInputElement>
 }
 const ExaltTypeSelect = (props: Props) => {
   const { value, onChange } = props
-
-  const MenuItemMapping = (t: string) => (
-    <MenuItem key={t} value={t}>
-      {prettyCanonType(t)}
-    </MenuItem>
-  )
 
   const canonChoices = [
     'Character',
@@ -26,6 +26,7 @@ const ExaltTypeSelect = (props: Props) => {
     'AbyssalCharacter',
     'AlchemicalCharacter',
     'InfernalCharacter',
+    'LiminalCharacter',
   ].map(MenuItemMapping)
 
   const customChoices = [

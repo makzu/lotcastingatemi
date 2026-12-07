@@ -3,7 +3,9 @@
 require 'rails_helper'
 
 RSpec.shared_examples_for 'Intimacies' do
-  let(:intimacies) { [{ 'subject' => 'a', 'rating' => 1, 'hidden' => true }, { 'subject' => 'b', 'rating' => 1, 'hidden' => false }] }
+  let(:intimacies) do
+    [{ 'subject' => 'a', 'rating' => 1, 'hidden' => true }, { 'subject' => 'b', 'rating' => 1, 'hidden' => false }]
+  end
   let(:model) { create(described_class.name.underscore, ties: intimacies, principles: intimacies) }
 
   describe '#without_secrets' do

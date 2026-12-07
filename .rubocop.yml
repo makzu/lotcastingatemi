@@ -69,6 +69,11 @@ Metrics/ClassLength:
 
 Metrics/MethodLength:
   Max: 15
+  CountAsOne:
+    - array
+    - hash
+    - heredoc
+    - method_call
 
 Naming/FileName:
   Exclude:

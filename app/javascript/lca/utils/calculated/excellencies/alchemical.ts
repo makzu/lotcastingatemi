@@ -46,7 +46,8 @@ const AlchemicalExcellency = (
   _stunt = false,
 ) =>
   Math.floor(
-    (attr(character, attribute) + character.essence) / (staticRating ? 2 : 1),
+    Math.max(attr(character, attribute) + character.essence, 10) /
+      (staticRating ? 2 : 1),
   )
 
 export default AlchemicalExcellency

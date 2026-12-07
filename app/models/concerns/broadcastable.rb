@@ -38,17 +38,13 @@ module Broadcastable
     end
 
     def parent
-      if is_a?(Character) || is_a?(Qc) || is_a?(Battlegroup) || is_a?(CombatActor)
-        return player
-      end
+      return player if is_a?(Character) || is_a?(Qc) || is_a?(Battlegroup) || is_a?(CombatActor)
 
       character
     end
 
     def chron_id
-      if is_a?(Character) || is_a?(Qc) || is_a?(Battlegroup) || is_a?(CombatActor)
-        return chronicle_id
-      end
+      return chronicle_id if is_a?(Character) || is_a?(Qc) || is_a?(Battlegroup) || is_a?(CombatActor)
 
       nil
     end

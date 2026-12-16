@@ -8,7 +8,7 @@ Lot-Casting Atemi is a character manager for Exalted Third Edition, a tabletop r
 
 Keep track of your characters' attributes, abilities, charms, merits, and more all from one place, accessible from any device with an Internet connection. PC screens, phones, and tablets are all supported, and character sheets are synced in real-time across all devices.
 
-Solar and Dragon-Blooded Exalts, as well as mortal characters, are fully supported. Custom and homebrew exalts are also available. A robust excellency builder allows for any dice cap published in an official supplement, and many that aren't.
+All published exalt types up to and including Liminals, as well as mortals, are fully supported. Homebrew exalt types and Exigents are, as well. A robust excellency builder allows for any dice cap published in an official supplement, and many that aren't.
 
 Quick Characters are fully supported, and have their own merits, charms, intimacies, and dice pools.
 

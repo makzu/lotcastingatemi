@@ -59,10 +59,10 @@ const WelcomePage = () => (
         </Typography>
 
         <Typography paragraph>
-          Supports Solar, Lunar, and Dragon-Blooded Exalts and Mortal
-          Characters, with automatic tracking of Caste/Aspect/Favored Abilities,
-          and Excellencies. Or forge your own path with Custom Attribute,
-          Ability, or Essence Exalt types.
+          Supports all published Exalt types up to and including Liminals, as
+          well as mortal Characters, with automatic tracking of
+          Caste/Aspect/Favored Abilities, and Excellencies. Or forge your own
+          path with Custom Attribute, Ability, or Essence Exalt types.
         </Typography>
 
         <Typography>

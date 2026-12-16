@@ -7,6 +7,7 @@ import type { Character } from '@lca/types/character.ts'
 import type { CharacterType } from './CharacterMenuItem.ts'
 import MenuBattlegroupFromQc from './MenuBattlegroupFromQc.tsx'
 import MenuChangeExaltType from './MenuChangeExaltType.tsx'
+import CardMenuChronicleLink from './MenuChronicleLink.tsx'
 import MenuDelete from './MenuDelete.tsx'
 import MenuDuplicate from './MenuDuplicate.tsx'
 import MenuEdit from './MenuEdit.tsx'
@@ -54,6 +55,10 @@ const CharacterMenu = (props: Props) => {
           <MenuLinks key="links" characterType={characterType} id={id} />,
           <MenuEdit key="edit" characterType={characterType} id={id} />,
         ]}
+
+        {!chronicle && (
+          <CardMenuChronicleLink characterType={characterType} id={id} />
+        )}
 
         <MenuPinHide characterType={characterType} id={id} />
 

@@ -40,15 +40,14 @@ const CardMenuPin = ({ id, characterType }: Props) => {
         <ListItemIcon>
           {isPinned ? <Bookmark /> : <BookmarkBorder />}
         </ListItemIcon>
-        <ListItemText inset primary={isPinned ? 'Unpin' : 'Pin to Menu'} />
+        <ListItemText primary={isPinned ? 'Unpin' : 'Pin to Menu'} />
       </MenuItem>
 
-      <MenuItem button onClick={() => hide(!isHidden)}>
+      <MenuItem button onClick={hide}>
         <ListItemIcon>
           {isHidden ? <Visibility /> : <VisibilityOff />}
         </ListItemIcon>
         <ListItemText
-          inset
           primary={isHidden ? 'Unhide' : 'Hide from other players'}
         />
       </MenuItem>

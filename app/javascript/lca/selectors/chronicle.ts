@@ -67,3 +67,8 @@ export const amIStOfChronicle = createCachedSelector(
   [getCurrentPlayer, getSpecificChronicle],
   (player, chronicle) => player.id === chronicle?.st_id,
 )((state, id) => (getSpecificChronicle(state, id) || { st_id: 0 }).st_id)
+
+export const amIInChronicle = (state: RootState, id: number) => {
+  const player = getCurrentPlayer(state)
+  return [...player.chronicles, ...player.own_chronicles].includes(id)
+}

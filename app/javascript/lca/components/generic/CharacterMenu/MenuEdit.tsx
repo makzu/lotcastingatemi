@@ -15,7 +15,7 @@ const CardMenuEdit = ({ id, characterType }: Props) => {
       <ListItemIcon>
         <Edit />
       </ListItemIcon>
-      <ListItemText inset primary="Edit" />
+      <ListItemText primary="Edit" />
     </LinkMenuItem>
   )
 }

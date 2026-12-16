@@ -2,6 +2,12 @@
 
 ###### _Unreleased_
 
+## v136
+
+###### _December 16, 2026_
+
+- Fix `e.abil_martial_arts is null` error showing on characters and chronicles
+
 ## v135
 
 ###### _December 16, 2026_

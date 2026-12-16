@@ -2,6 +2,13 @@
 
 ###### _Unreleased_
 
+## v135
+
+###### _December 16, 2026_
+
+- Liminals can now be created
+- Minor visual polish and bug fixes
+
 ## v134
 
 ###### _July 8, 2026_

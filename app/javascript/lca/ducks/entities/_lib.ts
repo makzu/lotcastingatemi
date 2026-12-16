@@ -77,7 +77,7 @@ export const standardTypes = (
   payloadFunc = massagePayload(type),
   metaFunc = successMeta,
 ): TypesTuple => [
-  action.start(null, metaFunc),
+  action.start(),
   action.success(payloadFunc, metaFunc),
   action.failure(),
 ]
@@ -120,7 +120,15 @@ export const crudAction = (
 ): CrudActionGroup => ({
   start: createAction(`${API}/${type}/${action}/${START}`, null, meta),
   success: createAction(`${API}/${type}/${action}/${SUCCESS}`, null, meta),
-  failure: createAction(`${API}/${type}/${action}/${FAILURE}`, null, meta),
+  // failure: createAction(`${API}/${type}/${action}/${FAILURE}`, null, meta),
+  failure: () => ({
+    type: `${API}/${type}/${action}/${FAILURE}`,
+    meta: (_action, _state, res) => {
+      if (res.ok)
+        return null
+      return { status: res.status, message: res.statusText }
+    }
+  }),
 })
 
 export const reducerUpdateAction =

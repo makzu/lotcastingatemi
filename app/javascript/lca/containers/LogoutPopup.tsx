@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect } from 'react'
 import {
   Button,
   type ButtonProps,
@@ -26,17 +26,18 @@ const LogoutPopup = () => {
     isPublicCharacterPage(state, window.location.pathname),
   )
   const [isOpen, setOpen] = useDialogLogic()
-  const [timer, setTimer] = useState(null)
   useEffect(() => {
+    let timerId: ReturnType<typeof setTimeout>
+
     if (!(authenticated || isLoading || isPublic)) {
-      setTimer(setTimeout(() => setOpen(), 500))
-    } else {
-      clearTimeout(timer)
+      timerId = setTimeout(() => setOpen(), 1000)
     }
+
     return () => {
-      clearTimeout(timer)
+      if (timerId !== undefined)
+        clearTimeout(timerId)
     }
-  }, [authenticated, isLoading, isPublic, setOpen, timer])
+  }, [authenticated, isLoading, isPublic, setOpen])
 
   return (
     <Dialog open={isOpen}>

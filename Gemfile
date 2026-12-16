@@ -10,7 +10,7 @@ gem 'vite_rails', '~> 3.11'
 # Use postgres as the database for Active Record
 gem 'pg', '~> 1.7'
 # Use Puma as the app server
-gem 'puma', '~> 8.1'
+gem 'puma', '~> 8.2'
 
 # For JSON responses
 gem 'active_model_serializers', '~> 0.10'
@@ -24,13 +24,13 @@ gem 'deep_cloneable', '~> 3.2'
 # Use ActiveModel has_secure_password
 gem 'bcrypt', '~> 3.1'
 
-gem 'bootsnap', '~> 1.26', require: false
+gem 'bootsnap', '~> 1.27', require: false
 
 # Authentication/Authorization
 gem 'knock', '~> 2.2', git: 'https://github.com/makzu/knock'
 gem 'pundit', '~> 2.5'
 
-gem 'omniauth', '~> 2.3'
+gem 'omniauth', '~> 2.4'
 gem 'omniauth-google-oauth2', '~> 1.2'
 gem 'omniauth-rails_csrf_protection', '~> 2.0'
 
@@ -55,7 +55,7 @@ end
 
 # For Heroku Ruby metrics
 gem 'barnes', '~> 1.0'
-gem 'scout_apm', '~> 7.0'
+gem 'scout_apm', '~> 7.1'
 
 # logging
 gem 'colorize', '~> 1.1'

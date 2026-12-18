@@ -2,6 +2,13 @@
 
 ###### _Unreleased_
 
+## v138
+
+###### _December 18, 2026_
+
+- Fix incorrect Aspect Attributes for some Liminal Aspects (Thanks, Smoking Pistil!)
+- Marrow Aspect's anima power now appears on soak ratings
+
 ## v136
 
 ###### _December 16, 2026_

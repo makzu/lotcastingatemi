@@ -19,7 +19,7 @@ const loadingMessages = [
   'Rolling Perception+Dodge',
   'Rolling Intelligence+Melee',
   'Rolling Wits+Resistance',
-  'Waiting for the next splatbook Kickstarter',
+  'Waiting for the next splatbook crowdfund',
   'Cross-referencing Adversaries of the Righteous PDFs',
   'Cross-referencing Hundred Devils Night Parade PDFs',
   'Forgetting 2e lore',
@@ -36,8 +36,11 @@ const loadingMessages = [
   'Sacred hunting new files',
   'Petitioning the Incarnae',
   'Consulting the Loom of Fate',
+  'Venting Resonance',
+  'Installing new components',
   'Entering Devil-Body',
   'Memorizing the new Infernal Caste names',
+  'Sewing on new grafts',
 ]
 
 const Placeholder = () => <Typography>{sample(loadingMessages)}...</Typography>

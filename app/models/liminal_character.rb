@@ -14,8 +14,8 @@ class LiminalCharacter < Character
   LIMINAL_CASTES = %w[blood breath flesh marrow soil].freeze
   CASTE_ATTRIBUTES = {
     blood:  %w[appearance manipulation stamina],
-    flesh:  %w[dexterity perception wits],
-    breath: %w[charisma stamina strength],
+    breath: %w[dexterity perception wits],
+    flesh:  %w[charisma stamina strength],
     marrow: %w[intelligence manipulation wits],
     soil:   %w[intelligence perception strength]
   }.freeze
@@ -77,6 +77,7 @@ class LiminalCharacter < Character
     self.excellencies_for = []
     self.caste_abilities = []
     self.favored_abilities = []
+    self.caste_attributes = (CASTE_ATTRIBUTES[caste.to_sym] || [])
   end
 
   def caste_attributes_are_valid

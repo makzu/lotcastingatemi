@@ -41,7 +41,7 @@ export function soak(character: Character, merits: string[], spells: string[]) {
     ]
   }
 
-  // Earth aspect DBs gain higher of 3 or (essence) to soak generally
+  // Earth aspect DBs gain higher of (essence) or 3 to soak generally
   // Fire aspect DBs gain (essence) soak vs heat
   if (
     character.type !== 'Character' &&
@@ -77,6 +77,32 @@ export function soak(character: Character, merits: string[], spells: string[]) {
           },
         ]
         break
+    }
+  }
+
+  // Marrow Aspect Liminals gain higher of (essence) or 3 to soak generally
+  if (
+    character.type !== 'Character' &&
+    (character.type === 'LiminalCharacter' ||
+      (character.exalt_type ?? '').toLowerCase().startsWith('liminal'))
+  ) {
+    if (character.caste === 'marrow') {
+      if (bonfire) {
+        b += Math.max(character.essence, 3)
+        bonus = [
+          ...bonus,
+          { label: 'anima', bonus: Math.max(character.essence, 3) },
+        ]
+      } else {
+        bonus = [
+          ...bonus,
+          {
+            label: '/5m anima',
+            bonus: Math.max(character.essence, 3),
+            situational: true,
+          },
+        ]
+      }
     }
   }
 

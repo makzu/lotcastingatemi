@@ -39,6 +39,7 @@ interface Props extends WithStyles<typeof styles> {
   margin?: 'none' | 'dense' | 'normal'
   onChange: NonNullable<TextFieldProps['onChange']>
   SelectProps?: TextFieldProps['SelectProps']
+  maxCount?: number
 }
 class AbilitySelect extends Component<Props> {
   checkChange: typeof this.props.onChange = (e) => {
@@ -60,6 +61,8 @@ class AbilitySelect extends Component<Props> {
       classes,
     } = props
 
+    const maxCount = props.maxCount ?? Number.POSITIVE_INFINITY
+
     const abils = attributesOnly ? [] : abilities || ABILITIES_ALL
     const attrs =
       attributesOnly || withAttributes || (attributes && attributes.length > 0)
@@ -67,12 +70,28 @@ class AbilitySelect extends Component<Props> {
         : []
 
     const abilItems = abils.map((a) => (
-      <MenuItem key={a.abil} value={a.abil.substring(5)}>
+      <MenuItem
+        key={a.abil}
+        value={a.abil.substring(5)}
+        disabled={
+          multiple &&
+          props.value.length >= maxCount &&
+          !props.value.includes(a.abil.substring(5))
+        }
+      >
         {a.pretty}
       </MenuItem>
     ))
     const attrItems = attrs.map((a) => (
-      <MenuItem key={a.attr} value={a.pretty.toLowerCase()}>
+      <MenuItem
+        key={a.attr}
+        value={a.pretty.toLowerCase()}
+        disabled={
+          multiple &&
+          props.value.length >= maxCount &&
+          !props.value.includes(a.pretty.toLowerCase())
+        }
+      >
         {a.pretty}
       </MenuItem>
     ))

@@ -30,6 +30,7 @@ const LiminalExaltEditor = ({ character, onChange }: Props) => {
         multiple
         fullWidth
         margin="dense"
+        maxCount={1}
       />
       <AbilitySelect
         attributesOnly

@@ -7,6 +7,7 @@
 ###### _December 21, 2026_
 
 - Fix an issue with setting Liminal Favored Abilities and Excellencies (Thanks, Rohtirn!)
+- Fix Caste/Favored Attribute/Ability selectors allowing you to assign too many (but silently failing anyway)
 
 ## v138
 

@@ -40,6 +40,7 @@ const LunarExaltEditor = ({ character, onChange }: Props) => {
         multiple
         fullWidth
         margin="dense"
+        maxCount={2}
       />
       <br />
 
@@ -53,6 +54,7 @@ const LunarExaltEditor = ({ character, onChange }: Props) => {
         multiple
         fullWidth
         margin="dense"
+        maxCount={2}
       />
     </BlockPaper>
   )

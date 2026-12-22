@@ -74,7 +74,6 @@ class LiminalCharacter < Character
     self.aura = ''
     self.excellency = ''
     self.excellency_stunt = ''
-    self.excellencies_for = []
     self.caste_abilities = []
     self.favored_abilities = []
     self.caste_attributes = (CASTE_ATTRIBUTES[caste.to_sym] || [])

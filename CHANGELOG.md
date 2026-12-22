@@ -2,6 +2,12 @@
 
 ###### _Unreleased_
 
+## v140
+
+###### _December 21, 2026_
+
+- Fix an issue with setting Liminal Favored Abilities and Excellencies (Thanks, Rohtirn!)
+
 ## v138
 
 ###### _December 18, 2026_

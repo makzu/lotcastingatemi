@@ -27,6 +27,7 @@ const LiminalExaltEditor = ({ character, onChange }: Props) => {
         value={character.favored_attributes}
         attributes={nonCasteAttributes(character)}
         onChange={onChange}
+        multiple
         fullWidth
         margin="dense"
       />

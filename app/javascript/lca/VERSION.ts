@@ -1,3 +1,3 @@
-const VERSION = 'v138'
+const VERSION = 'v140'
 
 export default VERSION

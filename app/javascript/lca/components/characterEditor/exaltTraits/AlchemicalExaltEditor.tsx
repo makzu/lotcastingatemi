@@ -30,6 +30,7 @@ const AlchemicalExaltEditor = ({ character, onChange }: Props) => {
         multiple
         fullWidth
         margin="dense"
+        maxCount={1}
       />
     </BlockPaper>
   )

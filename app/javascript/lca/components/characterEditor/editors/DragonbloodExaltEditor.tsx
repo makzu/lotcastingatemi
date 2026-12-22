@@ -30,6 +30,7 @@ function DragonbloodExaltEditor({ character, onChange }: Props) {
         multiple
         fullWidth
         margin="dense"
+        maxCount={5}
       />
     </BlockPaper>
   )

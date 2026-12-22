@@ -48,6 +48,7 @@ function InfernalExaltEditor({ character, onChange }: Props) {
         multiple
         fullWidth
         margin="dense"
+        maxCount={5}
       />
       <br />
       <AbilitySelect
@@ -59,6 +60,7 @@ function InfernalExaltEditor({ character, onChange }: Props) {
         multiple
         fullWidth
         margin="dense"
+        maxCount={5}
       />
     </BlockPaper>
   )
